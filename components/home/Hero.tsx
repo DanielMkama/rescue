@@ -37,16 +37,20 @@ export function Hero() {
             folder, or your to-do list?
           </motion.h1>
 
-          <motion.p
+          <motion.div
             {...fadeUp}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-cream-100/85 sm:text-base"
+            className="mx-auto mt-3 max-w-2xl"
           >
-            A community platform that connects people with unfinished
-            projects to people willing to contribute time, skills,
-            knowledge, tools, materials, workspace or connections,
-            with no buying or selling involved.
-          </motion.p>
+            <p className="text-sm leading-relaxed text-cream-100/85 sm:text-base">
+              A platform where people share projects they cannot complete
+              alone, and others contribute skills, time, knowledge, tools,
+              materials or connections.
+            </p>
+            <p className="mt-2 text-sm font-medium leading-relaxed text-cream-100 sm:text-base">
+              The central question: What is missing, and who can help?
+            </p>
+          </motion.div>
 
           <motion.div
             {...fadeUp}
