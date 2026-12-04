@@ -29,8 +29,8 @@ export function RescueDayIntro() {
             Rescue Day: a monthly gathering for unfinished things
           </h2>
           <p className="mt-5 max-w-lg text-base leading-relaxed text-cream-100/80">
-            Once a month, people bring their stalled projects into one room
-            &mdash; and people with tools, skills and time show up to meet
+            Once a month, people bring their stalled projects into one room,
+            and people with tools, skills and time show up to meet
             them. Some of the best matches happen face to face.
           </p>
 

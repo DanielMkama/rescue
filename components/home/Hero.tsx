@@ -40,11 +40,12 @@ export function Hero() {
           <motion.p
             {...fadeUp}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-cream-100/85 sm:text-lg"
+            className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-cream-100/85 sm:text-lg"
           >
-            Someone nearby might have exactly the skill, tool or hour
-            you&apos;re missing &mdash; and you might have exactly what someone
-            else needs.
+            A community platform that connects people with unfinished
+            projects to people willing to contribute time, skills,
+            knowledge, tools, materials, workspace or connections,
+            with no buying or selling involved.
           </motion.p>
 
           <motion.div

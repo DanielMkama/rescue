@@ -42,7 +42,12 @@ export function ProjectCard({ project }: { project: Project }) {
             />
           )}
           <div className="absolute left-3 top-3">
-            <Badge tone={statusTones[project.status]}>{statusLabels[project.status]}</Badge>
+            <Badge
+              tone={statusTones[project.status]}
+              className="border-transparent bg-white font-semibold shadow-sm"
+            >
+              {statusLabels[project.status]}
+            </Badge>
           </div>
         </div>
 

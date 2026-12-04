@@ -56,7 +56,7 @@ const whoItsFor = [
   {
     title: "Project creators",
     description:
-      "People with something unfinished — a half-built boat, a half-written book, a half-wired garden — who are missing one specific thing to keep going.",
+      "People with something unfinished, like a half-built boat, a half-written book, or a half-wired garden, who are missing one specific thing to keep going.",
     cta: { href: "/projects/new", label: "Submit your project" },
   },
   {
@@ -89,7 +89,7 @@ export default function AboutPage() {
             </p>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-forest-600/85">
               The Unfinished Project Rescue exists to put those two people in
-              touch &mdash; online, and once a month in person at{" "}
+              touch, online, and once a month in person at{" "}
               <Link href="/rescue-day" className="underline decoration-moss-400 underline-offset-4">
                 Rescue Day
               </Link>
@@ -115,9 +115,9 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Two sides, one community"
             title="You can be a creator, a contributor, or both"
-            description="Most people end up being both eventually — bringing their own unfinished project one month, and showing up to help with someone else's the next."
+            description="Most people end up being both eventually, bringing their own unfinished project one month, and showing up to help with someone else's the next."
             align="center"
-            className="mx-auto"
+            className="mx-auto max-w-3xl"
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2">
             {whoItsFor.map((item) => (
@@ -147,14 +147,14 @@ export default function AboutPage() {
 
       <section className="bg-forest-800 py-20 text-cream-100 sm:py-24">
         <Container>
-          <div className="mx-auto max-w-2xl text-center">
+          <div className="mx-auto max-w-4xl text-center">
             <p className="mb-3 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-moss-300">
               Our principles
             </p>
             <h2 className="font-serif text-3xl leading-tight sm:text-4xl">
               What this platform is, and deliberately isn&apos;t
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-cream-100/80">
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-cream-100/80">
               We&apos;ve turned down features that would have made this feel more
               like a typical startup product, because they would have worked
               against the reason people show up here in the first place.
@@ -200,7 +200,7 @@ export default function AboutPage() {
             <ul className="mt-6 space-y-4 text-sm leading-relaxed text-forest-700">
               <li className="flex items-start gap-3">
                 <Scale className="mt-0.5 h-4 w-4 shrink-0 text-moss-600" />
-                Public, approximate locations only &mdash; never an exact
+                Public, approximate locations only, never an exact
                 address, shown without your consent.
               </li>
               <li className="flex items-start gap-3">
@@ -220,7 +220,7 @@ export default function AboutPage() {
 
       <section className="bg-cream-100 py-20 text-center sm:py-24">
         <Container>
-          <h2 className="mx-auto max-w-xl font-serif text-3xl leading-tight text-forest-800 sm:text-4xl">
+          <h2 className="mx-auto max-w-3xl font-serif text-3xl leading-tight text-forest-800 sm:text-4xl">
             Ready to see what&apos;s unfinished nearby?
           </h2>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
