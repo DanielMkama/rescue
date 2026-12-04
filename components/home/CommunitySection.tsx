@@ -28,11 +28,10 @@ export function CommunitySection() {
     <section className="bg-cream-200 py-20 sm:py-24">
       <Container>
         <SectionHeading
-          eyebrow="Generosity, not transactions"
           title="A community built on giving, not scorekeeping"
           description="There are no leaderboards, no points and no payments here. Just people choosing, voluntarily, to help each other finish things."
           align="center"
-          className="mx-auto"
+          className="mx-auto max-w-4xl"
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-3">

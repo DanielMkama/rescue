@@ -3,7 +3,6 @@ import { FeaturedProjects } from "@/components/home/FeaturedProjects";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { RescueDayIntro } from "@/components/home/RescueDayIntro";
 import { CommunitySection } from "@/components/home/CommunitySection";
-import { FinalCta } from "@/components/home/FinalCta";
 
 export default function HomePage() {
   return (
@@ -13,7 +12,6 @@ export default function HomePage() {
       <HowItWorks />
       <RescueDayIntro />
       <CommunitySection />
-      <FinalCta />
     </>
   );
 }

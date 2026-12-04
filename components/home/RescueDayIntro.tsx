@@ -36,7 +36,7 @@ export function RescueDayIntro() {
 
           <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-cream-100/15 bg-cream-100/5 p-5 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-2 text-sm text-cream-100/85">
-              <p className="inline-flex items-center gap-2">
+              <p className="flex items-center gap-2">
                 <Calendar className="h-4 w-4 text-moss-300" />
                 {eventDate.toLocaleDateString("en-US", {
                   month: "long",
@@ -45,11 +45,11 @@ export function RescueDayIntro() {
                 })}{" "}
                 &middot; {event.startTime}&ndash;{event.endTime}
               </p>
-              <p className="inline-flex items-center gap-2">
+              <p className="flex items-center gap-2">
                 <MapPin className="h-4 w-4 text-moss-300" />
                 {event.venue}, {event.neighborhood}
               </p>
-              <p className="inline-flex items-center gap-2">
+              <p className="flex items-center gap-2">
                 <Users className="h-4 w-4 text-moss-300" />
                 {event.registered} of {event.capacity} spots filled
               </p>

@@ -26,7 +26,7 @@ export function EventCard({
       </div>
 
       <div className="space-y-2 text-sm text-forest-600/80">
-        <p className="inline-flex items-center gap-2">
+        <p className="flex items-center gap-2">
           <Calendar className="h-4 w-4 text-moss-500" />
           {date.toLocaleDateString("en-US", {
             weekday: "long",
@@ -34,11 +34,11 @@ export function EventCard({
             day: "numeric",
           })}
         </p>
-        <p className="inline-flex items-center gap-2">
+        <p className="flex items-center gap-2">
           <Clock className="h-4 w-4 text-moss-500" />
           {event.startTime}&ndash;{event.endTime}
         </p>
-        <p className="inline-flex items-center gap-2">
+        <p className="flex items-center gap-2">
           <MapPin className="h-4 w-4 text-moss-500" />
           {event.venue}, {event.neighborhood}
         </p>
