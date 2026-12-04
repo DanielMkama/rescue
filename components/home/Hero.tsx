@@ -40,12 +40,13 @@ export function Hero() {
           <motion.div
             {...fadeUp}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mx-auto mt-3 max-w-2xl"
+            className="mx-auto mt-3 max-w-3xl"
           >
             <p className="text-sm leading-relaxed text-cream-100/85 sm:text-base">
-              A platform where people share projects they cannot complete
-              alone, and others contribute skills, time, knowledge, tools,
-              materials or connections.
+              A platform where people share projects they cannot finish
+              alone or projects they&apos;ve abandoned, and others
+              contribute skills, time, knowledge, tools, materials or
+              connections.
             </p>
             <p className="mt-2 text-sm font-medium leading-relaxed text-cream-100 sm:text-base">
               The central question: What is missing, and who can help?
