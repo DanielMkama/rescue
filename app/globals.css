@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-50: #eef1ef;
+  --color-forest-100: #dce3de;
+  --color-forest-200: #b4c2b8;
+  --color-forest-300: #8ca192;
+  --color-forest-400: #64806c;
+  --color-forest-500: #3f5c47;
+  --color-forest-600: #2c4232;
+  --color-forest-700: #213427;
+  --color-forest-800: #17251f;
+  --color-forest-900: #0f1915;
+
+  --color-moss-50: #f1f4f0;
+  --color-moss-100: #dee6dc;
+  --color-moss-200: #beccb9;
+  --color-moss-300: #9db296;
+  --color-moss-400: #7b9873;
+  --color-moss-500: #526b4d;
+  --color-moss-600: #435a3f;
+  --color-moss-700: #354931;
+  --color-moss-800: #273624;
+  --color-moss-900: #192316;
+
+  --color-cream-50: #ffffff;
+  --color-cream-100: #f7f6f0;
+  --color-cream-200: #efede3;
+
+  --color-border-subtle: #e8e9e1;
+  --color-clay: #c8694a;
+  --color-gold: #c79a4b;
+
+  --font-sans: var(--font-sans-base), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-base), ui-serif, Georgia, serif;
+
+  --shadow-soft: 0 2px 20px -4px rgba(23, 37, 31, 0.08);
+  --shadow-card: 0 4px 24px -6px rgba(23, 37, 31, 0.1);
+
+  --animate-fade-up: fade-up 0.6s ease-out forwards;
+
+  @keyframes fade-up {
+    0% {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream-100);
+  color: var(--color-forest-800);
+}
+
+::selection {
+  background-color: var(--color-moss-500);
+  color: var(--color-cream-100);
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
